@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.pth
+*.pt
+*.pkl
+outputs/
+logs/
+dev_notes/
+.DS_Store
+*.egg-info/

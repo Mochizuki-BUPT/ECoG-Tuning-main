@@ -1,0 +1,11 @@
+{
+    "P01": {"n_electrodes": 99},
+    "P02": {"n_electrodes": 90},
+    "P03": {"n_electrodes": 235},
+    "P04": {"n_electrodes": 143},
+    "P05": {"n_electrodes": 159},
+    "P06": {"n_electrodes": 166},
+    "P07": {"n_electrodes": 116},
+    "P08": {"n_electrodes": 72},
+    "P09": {"n_electrodes": 188}
+}
